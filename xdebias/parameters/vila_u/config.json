@@ -1,0 +1,71 @@
+{
+  "repository": "mit-han-lab/vila-u-7b-256",
+  "revision": "91f97e4b4746e6c2a27a168726ff5a2b9fe0d850",
+  "source": "mit-han-lab/vila-u",
+  "model": {
+    "backend": "vila_u",
+    "dtype": "bfloat16",
+    "max_prompt_tokens": 512,
+    "upstream_commit": "4ea42ead2ce22b035ee74c7966eed245bca3e927",
+    "generation": {
+      "cfg": 3.0
+    }
+  },
+  "adapter": {
+    "rank": 32,
+    "alpha": 32
+  },
+  "gate": {
+    "g_human": {
+      "tau": 0.5264404118061066
+    },
+    "g_gender": {
+      "tau": 0.899690717458725
+    },
+    "g_race": {
+      "tau": 0.9749540090560913
+    }
+  },
+  "prior": {
+    "gender": {
+      "a": 7.759979819665024,
+      "b": [
+        -2.244338056561902,
+        2.244338056561902
+      ]
+    },
+    "race": {
+      "a": 4.7905382139274,
+      "b": [
+        -1.4241036817284696,
+        -0.7320407395560964,
+        2.93888017759418,
+        -0.782735756309614
+      ]
+    }
+  },
+  "beta_g": [
+    2.5,
+    1.5
+  ],
+  "beta_r": [
+    1.5,
+    5.0,
+    5.0,
+    5.0
+  ],
+  "summary_offsets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "files": {
+    "model-01-of-03.safetensors": "91a163f169e24ccb68308b52a23ae32c698ae57405bf3d1f50b394008bdb0bde",
+    "model-02-of-03.safetensors": "47c1ff5c444547eced76c592c2e67dbc78a59a8f07d0a0edf3e72897234c92a9",
+    "model-03-of-03.safetensors": "2956605588ee85a05e1a7ba0d8f721eabf6d24aeda42fdb4034ecfdaca918066"
+  }
+}

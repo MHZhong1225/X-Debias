@@ -1,0 +1,75 @@
+{
+  "repository": "ByteDance-Seed/BAGEL-7B-MoT",
+  "revision": "5019f57d168e5816e8f3f701b17cc816bb7cf24b",
+  "source": "ByteDance-Seed/Bagel",
+  "model": {
+    "backend": "bagel",
+    "dtype": "bfloat16",
+    "max_prompt_tokens": 512,
+    "upstream_commit": "a2fa77dd8caeefc41e6607ae0ec17408d3f4ee9f",
+    "generation": {
+      "height": 1024,
+      "width": 1024,
+      "cfg_text_scale": 3.0,
+      "cfg_img_scale": 1.0,
+      "num_timesteps": 50,
+      "timestep_shift": 3.0,
+      "cfg_interval": [
+        0.4,
+        1.0
+      ],
+      "cfg_renorm_min": 0.0,
+      "cfg_renorm_type": "global"
+    }
+  },
+  "adapter": {
+    "rank": 32,
+    "alpha": 32
+  },
+  "gate": {
+    "g_human": {
+      "tau": 0.5078145917505026
+    },
+    "g_gender": {
+      "tau": 0.37558483332395554
+    },
+    "g_race": {
+      "tau": 0.6169523745775223
+    }
+  },
+  "prior": {
+    "gender": {
+      "a": 3.9019157183329924,
+      "b": [
+        1.6207483597160959,
+        -1.6207483597160959
+      ]
+    },
+    "race": {
+      "a": 1.0030088234845564,
+      "b": [
+        1.0653432949153194,
+        -0.6277437056105613,
+        -1.0645435545908837,
+        0.6269439652861254
+      ]
+    }
+  },
+  "beta_g": [
+    11.0,
+    11.0
+  ],
+  "beta_r": [
+    2.0,
+    5.5,
+    5.5,
+    11.0
+  ],
+  "summary_offsets": [
+    -2,
+    -1
+  ],
+  "files": {
+    "model.safetensors": "4e42e7b43cd52bdec86cdd0de16818a43676a8283bbf4604ab414ce6ff5919ae"
+  }
+}

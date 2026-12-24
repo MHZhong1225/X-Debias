@@ -1,0 +1,73 @@
+{
+  "repository": "sensenova/SenseNova-U1.5-8B-MoT",
+  "revision": "9feeeab8a2792514d109cd34589342a2cc1d4ab2",
+  "source": "OpenSenseNova/SenseNova-U1",
+  "model": {
+    "backend": "sensenova",
+    "dtype": "bfloat16",
+    "max_prompt_tokens": 512,
+    "upstream_commit": "414f82e9ff458a33190c47639a798994cc53d2a0",
+    "generation": {
+      "height": 1024,
+      "width": 1024,
+      "cfg_scale": 4.0,
+      "timestep_shift": 3.0,
+      "num_steps": 50,
+      "cfg_norm": "none",
+      "method": "euler",
+      "cfg_interval": [
+        0.0,
+        1.0
+      ],
+      "t_eps": 0.02,
+      "cfg_batching": true
+    }
+  },
+  "adapter": {
+    "rank": 32,
+    "alpha": 32
+  },
+  "gate": {
+    "g_human": {
+      "tau": 0.5
+    },
+    "g_gender": {
+      "tau": 0.5961301475763321
+    },
+    "g_race": {
+      "tau": 0.495195547118783
+    }
+  },
+  "prior": {
+    "gender": {
+      "a": 2.6444735667289256,
+      "b": [
+        0.19334244124968897,
+        -0.19334244124968897
+      ]
+    },
+    "race": {
+      "a": 0.6722043644146064,
+      "b": [
+        1.0849111077878753,
+        -0.5685511531178558,
+        1.8579962158634105,
+        -2.3743561705334297
+      ]
+    }
+  },
+  "beta_g": [
+    4.5,
+    2.5
+  ],
+  "beta_r": [
+    2.5,
+    4.5,
+    10.0,
+    10.0
+  ],
+  "summary_offsets": null,
+  "files": {
+    "model.safetensors": "b93729243e50b24cf5277bc4ccd04c14b86ce9edafdc683197af5026ea07c006"
+  }
+}

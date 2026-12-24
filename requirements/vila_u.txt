@@ -1,0 +1,14 @@
+torch==2.3.0
+torchvision==0.18.0
+transformers==4.36.2
+accelerate==0.34.2
+huggingface-hub==0.36.2
+safetensors==0.7.0
+numpy==1.26.4
+Pillow==11.3.0
+sentencepiece==0.1.99
+protobuf==4.25.9
+opencv-python-headless==4.8.0.76
+loguru==0.7.3
+einops==0.6.1
+flash-attn @ https://github.com/Dao-AILab/flash-attention/releases/download/v2.5.8/flash_attn-2.5.8+cu122torch2.3cxx11abiFALSE-cp310-cp310-linux_x86_64.whl#sha256=13454dd3d37cf173649bd389b84614b8072fb283f8f2fd23a65ab66caafc304b
